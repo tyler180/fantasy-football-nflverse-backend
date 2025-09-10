@@ -14,7 +14,7 @@ import (
 	"github.com/aws/aws-sdk-go-v2/service/athena"
 	"github.com/aws/aws-sdk-go-v2/service/athena/types"
 
-	m "github.com/yourname/fantasy-football-backends/tools/athena-materializer/internal/materializer"
+	m "github.com/tyler180/fantasy-football-nflverse-backend/tools/athena-materializer/internal/materializer"
 )
 
 type Event struct {
